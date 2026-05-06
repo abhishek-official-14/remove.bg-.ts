@@ -1,0 +1,41 @@
+{
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur s'est produite",
+    "success": "Succès !",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "close": "Fermer"
+  },
+  "navigation": {
+    "home": "Accueil",
+    "dashboard": "Tableau de bord",
+    "pricing": "Tarifs",
+    "faq": "FAQ",
+    "blog": "Blog",
+    "login": "Connexion",
+    "register": "S'inscrire",
+    "logout": "Déconnexion"
+  },
+  "backgroundRemover": {
+    "title": "Suppresseur de Fond IA",
+    "description": "Supprimez les arrière-plans d'images instantanément avec l'IA",
+    "upload": "Télécharger l'image",
+    "processing": "Traitement...",
+    "download": "Télécharger",
+    "tryAgain": "Réessayer",
+    "success": "Arrière-plan supprimé avec succès !",
+    "error": "Échec de la suppression de l'arrière-plan"
+  },
+  "pricing": {
+    "title": "Tarifs simples et transparents",
+    "description": "Choisissez le plan qui vous convient",
+    "free": "Gratuit",
+    "basic": "Basique",
+    "pro": "Professionnel",
+    "enterprise": "Entreprise"
+  }
+}
+Missing Config Files

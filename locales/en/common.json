@@ -1,0 +1,40 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success!",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close"
+  },
+  "navigation": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "blog": "Blog",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout"
+  },
+  "backgroundRemover": {
+    "title": "AI Background Remover",
+    "description": "Remove image backgrounds instantly with AI",
+    "upload": "Upload Image",
+    "processing": "Processing...",
+    "download": "Download",
+    "tryAgain": "Try Again",
+    "success": "Background removed successfully!",
+    "error": "Failed to remove background"
+  },
+  "pricing": {
+    "title": "Simple, transparent pricing",
+    "description": "Choose the plan that works for you",
+    "free": "Free",
+    "basic": "Basic",
+    "pro": "Pro",
+    "enterprise": "Enterprise"
+  }
+}
